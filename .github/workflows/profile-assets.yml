@@ -1,0 +1,55 @@
+name: Profile assets
+
+# Redraws the cards in assets/generated and commits them when they changed.
+# Needs no secret: GITHUB_TOKEN is enough, because it only reads public data.
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/telemetry.py
+      - .github/workflows/profile-assets.yml
+
+permissions: {}
+
+concurrency:
+  group: profile-assets
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Draw the statistics cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/telemetry.py --user "$GITHUB_REPOSITORY_OWNER" --out assets/generated
+
+      - name: Draw the contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake-dark.svg?color_snake=#bb9af7&color_dots=#24283b,#3d59a1,#5a7dd0,#7aa2f7,#7dcfff
+            assets/generated/snake-light.svg?color_snake=#7847bd&color_dots=#d5d6e2,#a9c5f2,#6ea6ee,#2e7de9,#1a56b0
+
+      - name: Commit what changed
+        run: |
+          git add assets/generated
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile cards"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push

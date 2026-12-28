@@ -188,26 +188,26 @@ Click a badge to see that tool at work in my code.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/skyline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/skyline-light.svg">
-  <img src="assets/generated/skyline-dark.svg" width="100%" alt="My contributions over the last year drawn as a city, with one building per active day">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/stats/skyline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v2/stats/skyline-light.svg">
+  <img src="assets/v2/stats/skyline-dark.svg" width="100%" alt="My contributions over the last year drawn as a city, with one building per active day">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/overview-light.svg">
-  <img src="assets/generated/overview-dark.svg" width="415" alt="Contributions, active days, longest streak and public repositories in the last 12 months">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/stats/overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v2/stats/overview-light.svg">
+  <img src="assets/v2/stats/overview-dark.svg" width="415" alt="Contributions, active days, longest streak and public repositories in the last 12 months">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/languages-light.svg">
-  <img src="assets/generated/languages-dark.svg" width="415" alt="Languages in my public repositories by size of code">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/stats/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v2/stats/languages-light.svg">
+  <img src="assets/v2/stats/languages-dark.svg" width="415" alt="Languages in my public repositories by size of code">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/snake-light.svg">
-  <img src="assets/generated/snake-dark.svg" width="834" alt="A snake eating its way through my contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/stats/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v2/stats/snake-light.svg">
+  <img src="assets/v2/stats/snake-dark.svg" width="834" alt="A snake eating its way through my contribution graph">
 </picture>
 
 </div>
@@ -217,9 +217,9 @@ Click a badge to see that tool at work in my code.
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg">
-  <img src="assets/generated/activity-dark.svg" width="100%" alt="Contributions per day over the last 90 days">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/stats/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v2/stats/activity-light.svg">
+  <img src="assets/v2/stats/activity-dark.svg" width="100%" alt="Contributions per day over the last 90 days">
 </picture>
 
 </details>

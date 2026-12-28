@@ -4,7 +4,7 @@
 Run by .github/workflows/profile-assets.yml. Needs only the standard library and
 GITHUB_TOKEN, which GitHub Actions provides.
 
-    python scripts/telemetry.py --user Dev-hari1433 --out assets/generated
+    python scripts/telemetry.py --user Dev-hari1433 --out assets/v2/stats
 """
 
 import argparse
